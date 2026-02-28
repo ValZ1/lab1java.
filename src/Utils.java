@@ -1,7 +1,6 @@
-// version 1.0.0
-public class App {
+public class Utils {
     public static void main(String[] args) {
         System.out.println("Greetings from main!");
-        System.out.println("I love DOTA2");
+	    System.out.println("Urgent fix: Hello!");
     }
 }
